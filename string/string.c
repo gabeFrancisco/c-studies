@@ -10,7 +10,7 @@ int main(){
 
   printf("Type a text: ");
 
-  if(fgets(text, sizeof(textSize), stdin) != NULL){
+  if(fgets(text, sizeof(text), stdin) != NULL){
     size_t len = strlen(text);
     if(len > 0 && text[len-1] == '\n'){
       text[len-1] = '\0';
